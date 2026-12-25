@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Mitternachtswache: Vampire, Werwölfe und Hexen – und was dagegen hilft</title>
+<meta name="claude:search" content="Ein Lernspiel in zehn Leveln über Vampire, Werwölfe und Hexen für Spieler ab 10 Jahren. Man liest kurze Sagen von Lykaon bis Dracula, löst Rätsel, sammelt Siegel und läutet am Ende eine Glocke. Nachtszene mit großem Mond, Wolf und Stadtsilhouette. Gehört zu einem Brettspiel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Titel;src:url(schrift-titel.woff2);font-display:swap}
+@font-face{font-family:Text;src:url(schrift-text.woff2);font-display:swap}
+@font-face{font-family:Text;font-weight:700;src:url(schrift-text-fett.woff2);font-display:swap}
+:root{color-scheme:dark;--n:#241b35;--mo:#f2e6b8;--ro:#c2303a;--gr:#2f8a6c;--bl:#5a6fa3;--d:#150f21;--p:#33274c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--n);color:#f7f2e2;font:18px/1.55 Text,"Trebuchet MS",sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,.t{font-family:Titel,Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(40px,8vw,76px);color:var(--mo)}h2{font-size:32px}
+a{color:inherit}button,input{font:inherit}
+#v:focus{outline:none}
+.b{background:var(--ro);color:#fff;border:0;border-radius:10px;padding:11px 22px;min-height:46px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-block}
+.b.z{background:var(--p)}.b:hover{filter:brightness(1.12)}:focus-visible{outline:3px solid var(--mo);outline-offset:3px}
+.w{max-width:1080px;margin:auto;padding:0 18px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#start{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+#start .o{position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden}
+#start .o>svg{pointer-events:none;display:block;width:100%;height:max(50vw,260px);margin-top:auto;flex:none}
+#start .in{position:relative;z-index:1;padding:26px 24px 10px;max-width:560px}
+#start p{margin:.2em 0 1em}
+#start .u{padding:14px 24px;background:var(--d);display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center}
+#druck{padding:14px 24px 16px;background:var(--p);display:flex;gap:10px;flex-wrap:wrap;align-items:center}#druck b{margin-right:8px}
+#druck a{background:var(--mo);color:var(--d);border-radius:9px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center}#druck a:hover{background:#fff4c4}
+@media(min-width:1100px){#start .o{min-height:540px}#start .o>svg{position:absolute;bottom:0;left:0;height:50vw}#start .in{max-width:400px;margin-left:max(0px,calc(50vw - 880px))}#start h1{font-size:clamp(48px,5vw,64px);white-space:nowrap}}
+#team{border:2px solid var(--mo);background:var(--n);color:#fff;border-radius:10px;padding:9px 12px;width:230px;min-height:46px}
+.klee{font-family:Titel,serif;font-size:27px;color:var(--mo);display:inline-flex;align-items:center;gap:8px}
+</style>
+<section id="start"><div class="o"><div class="in"><h1>Mitternachtswache</h1><p><b>Vampire, Werwölfe und Hexen – und was dagegen hilft</b><br>Zehn Nächte, zehn alte Fälle. Löst sie, sammelt die Siegel und bringt die Glocke von Schattenfels wieder zum Läuten.</p>
+<p><label for="team">Name oder Team</label><br><input id="team" maxlength="30" autocomplete="off" placeholder="z. B. Die Eulen"></p>
+<p><button class="b" id="los">Zum Stadtplan</button></p></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="1200" height="600" fill="#241b35"/><circle cx="61" cy="23" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="258" cy="106" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="455" cy="189" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="652" cy="2" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="849" cy="85" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="1046" cy="168" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="43" cy="251" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="240" cy="64" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="437" cy="147" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="634" cy="230" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="831" cy="43" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="1028" cy="126" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="25" cy="209" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="222" cy="22" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="419" cy="105" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="616" cy="188" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="813" cy="1" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="1010" cy="84" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="7" cy="167" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="204" cy="250" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="401" cy="63" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="598" cy="146" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="795" cy="229" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="992" cy="42" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="1189" cy="125" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="186" cy="208" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="383" cy="21" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="580" cy="104" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="777" cy="187" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="974" cy="0" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="1171" cy="83" r="1.2" fill="#f2e6b8" opacity=".7"/><circle cx="168" cy="166" r="1.9" fill="#f2e6b8" opacity=".7"/><circle cx="365" cy="249" r="2.5999999999999996" fill="#f2e6b8" opacity=".7"/><circle cx="562" cy="62" r="1.2" fill="#f2e6b8" opacity=".7"/>
+<g transform="translate(213 90) scale(.85)"><circle cx="520" cy="250" r="185" fill="#f2e6b8"/><g fill="#dccb8f" opacity=".6"><circle cx="455" cy="190" r="26"/><circle cx="590" cy="170" r="16"/><circle cx="610" cy="300" r="34"/><circle cx="480" cy="330" r="18"/></g></g>
+<path d="M0 480 C150 410 260 450 380 490 C470 520 600 410 720 470 C880 540 1040 420 1200 470 V600 H0Z" fill="#33274c"/>
+<g fill="#150f21"><path d="M40 600 V480 L85.0 400 L130 480 V600 Z"/><path d="M135 600 V520 L170.0 410 L205 520 V600 Z"/><path d="M210 600 V450 L260.0 380 L310 450 V600 Z"/><path d="M690 600 V490 L730.0 400 L770 490 V600 Z"/><path d="M775 600 V525 L822.5 430 L870 525 V600 Z"/><path d="M960 600 V470 L1002.5 370 L1045 470 V600 Z"/><path d="M1050 600 V510 L1105.0 435 L1160 510 V600 Z"/><path d="M868 600 V340 L858 338 L905 230 L952 338 L942 340 V600 Z"/><g transform="translate(213 90) scale(.85)"><path d="M300 600 C360 560 420 480 520 472 C600 480 640 560 700 600Z"/><g transform="translate(432 300) scale(1.95)"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g>
+<g transform="translate(640 60) scale(.9)"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g><g transform="translate(300 70) scale(.6)"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g><g transform="translate(760 170) scale(.5)"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></g></g><rect x="62" y="510" width="13" height="18" fill="#f2e6b8"/><rect x="94" y="510" width="13" height="18" fill="#f2e6b8"/><rect x="62" y="555" width="13" height="18" fill="#f2e6b8"/><rect x="160" y="545" width="13" height="18" fill="#f2e6b8"/><rect x="230" y="485" width="13" height="18" fill="#f2e6b8"/><rect x="270" y="485" width="13" height="18" fill="#f2e6b8"/><rect x="270" y="535" width="13" height="18" fill="#f2e6b8"/><rect x="714" y="520" width="13" height="18" fill="#f2e6b8"/><rect x="738" y="560" width="13" height="18" fill="#f2e6b8"/><rect x="799" y="545" width="13" height="18" fill="#f2e6b8"/><rect x="832" y="545" width="13" height="18" fill="#f2e6b8"/><rect x="986" y="505" width="13" height="18" fill="#f2e6b8"/><rect x="1011" y="505" width="13" height="18" fill="#f2e6b8"/><rect x="986" y="555" width="13" height="18" fill="#f2e6b8"/><rect x="1078" y="535" width="13" height="18" fill="#f2e6b8"/><rect x="1116" y="535" width="13" height="18" fill="#f2e6b8"/><path d="M888 410 V378 a17 17 0 0 1 34 0 V410 Z" fill="#f2e6b8"/><path d="M905 374 c-8 1 -9 9 -10 18 l-3 6 h26 l-3 -6 c-1 -9 -2 -17 -10 -18z" fill="#150f21"/></svg></div>
+<nav id="druck" aria-label="Handbuch und Druckmaterial"><b>Zum Lesen und Ausdrucken</b><a href="https://ulrichschmalz-cloud.github.io/fit-in-mitternachtswache/Mitternachtswache_Handbuch.pdf" target="_blank" rel="noopener">Handbuch</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-mitternachtswache/Mitternachtswache_Spielplan_A3.pdf" target="_blank" rel="noopener">Spielplan A3</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-mitternachtswache/Mitternachtswache_Spielplan_zum_Kleben_2xA4.pdf" target="_blank" rel="noopener">Spielplan 2 × A4</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-mitternachtswache/Mitternachtswache_Spielmaterial.pdf" target="_blank" rel="noopener">Karten und Fallakten</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-mitternachtswache/Mitternachtswache_Praesentation.pptx" target="_blank" rel="noopener">Präsentation</a></nav>
+<div class="u"><span class="klee">Viel Erfolg! <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="#58b894"><circle cx="13" cy="13" r="8"/><circle cx="27" cy="13" r="8"/><circle cx="13" cy="27" r="8"/><circle cx="27" cy="27" r="8"/></g><path d="M20 20 C22 30 26 34 32 38" stroke="#58b894" stroke-width="3" fill="none"/></svg></span><span>Ab 10 Jahren · allein, im Team oder mit dem Brettspiel · Ulrich Schmalz, StD</span></div></section>
+<style>
+#kopf{position:sticky;top:0;background:var(--d);z-index:5;padding:8px 0}
+#kopf .w{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+#kopf button{background:none;border:0;color:inherit;cursor:pointer;min-height:44px;padding:4px 6px;text-decoration:underline;text-underline-offset:4px}
+#angst{display:flex;gap:3px;align-items:center;margin-left:auto}#angst i{width:13px;height:20px;border-radius:3px;background:#4a3d66}#angst i.an{background:var(--ro)}
+#kerzen{margin-left:10px;display:inline-flex;gap:4px}
+#orte{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;padding:0;list-style:none}
+#orte button{width:100%;height:100%;background:var(--p);border:0;border-radius:16px 16px 6px 6px;color:inherit;padding:16px 12px;cursor:pointer;text-align:center;line-height:1.25}
+#orte button:hover{background:#43345f}#orte button[disabled]{opacity:.45;cursor:not-allowed}#orte svg{width:84px;display:block;margin:0 auto 8px}#orte small{display:block;margin-top:5px;font-size:15px}
+#orte .fertig{background:var(--mo);color:var(--d)}#orte .fertig:hover{background:#fff4c4}
+.siegel{display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:10px 0 20px}.siegel b{width:52px;height:58px;border-radius:50%;background:#4a3d66;display:grid;place-items:center;font:700 28px/1 Text,sans-serif}.siegel b.an{background:var(--ro)}.siegel small{font:13px/1 Text;display:block;text-align:center}
+</style>
+<main id="app" hidden><div id="kopf"><div class="w"><button data-go="karte">Stadtplan</button><button data-go="mittel">Mittel</button><button data-go="quellen">Quellen</button><div id="angst" role="img"></div><span id="kerzen"></span></div></div>
+<div class="w" id="v" style="padding-top:26px;padding-bottom:60px" tabindex="-1"></div></main>
+<style>
+.blatt{background:#fffdf4;color:#241b35;border-radius:14px;padding:clamp(16px,4vw,34px);max-width:820px;margin:0 auto}
+.kopfz{display:flex;gap:18px;align-items:center;margin-bottom:16px}.kopfz svg{width:92px;flex:none}.kopfz p{margin:0}
+.blatt .txt p{margin:0 0 .9em;font-size:19px}.qu{font-size:15px;color:#5a4f70}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #b9b0cc;color:#241b35;border-radius:10px;padding:11px 14px;margin:8px 0;min-height:48px;cursor:pointer}
+.opt:hover:not([disabled]){border-color:var(--bl)}.opt.gut{background:#d5efe4;border-color:var(--gr)}.opt.nein{background:#f8d9da;border-color:var(--ro)}.opt.sel{border-color:var(--bl);background:#e3e8f5}
+.zwei{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.erk{background:#e6f3ee;border-radius:10px;padding:12px 16px;margin:14px 0}.erk.r{background:#f8e3e3}
+.stelle{cursor:pointer;border-radius:4px;background:none;border:0;padding:1px 3px;margin:0;color:inherit;font-size:20px;line-height:1.7}.stelle:hover{background:#e3e8f5}.stelle.gut{background:#bfe5d5;font-weight:700}
+.topf{display:flex;flex-wrap:wrap;gap:8px}.topf .opt{width:auto;flex:1 1 150px;text-align:center;font-weight:700}
+.zeile{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+#wort{text-transform:uppercase;letter-spacing:.12em;border:2px solid #241b35;border-radius:10px;padding:9px 12px;background:#fff;color:#241b35;width:230px;min-height:46px}
+.feld{position:relative;height:340px;background:var(--n);border-radius:12px;overflow:hidden;touch-action:manipulation}.feld button{position:absolute;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:0}.feld button::after{content:"";position:absolute;inset:13px;border-radius:50%;background:var(--mo)}.feld .fl{position:absolute;top:6px;left:0;width:74px}.feld .fe{position:absolute;top:0;right:0;width:64px;height:86px;background:var(--mo);border-radius:32px 0 0 0}
+.chat{background:#e3e8f5;border-radius:4px 16px 16px 16px;padding:11px 15px;margin:10px 0;max-width:90%}.chat.ich{background:#d5efe4;border-radius:16px 4px 16px 16px;margin-left:auto}
+.gsiegel{width:120px;height:134px;border-radius:50%;background:var(--ro);color:#fff;display:grid;place-items:center;font:700 74px/1 Text,sans-serif;margin:0 auto 8px;animation:da .5s}@keyframes da{from{transform:scale(2.2);opacity:0}}
+.lex{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}.lex li{background:#fffdf4;color:#241b35;border-radius:10px;padding:12px 14px}.lex svg{vertical-align:-6px;margin-right:5px}.lex em{font-style:normal;font-size:15px;border-radius:5px;padding:1px 7px;color:#fff;background:var(--bl)}.lex .aE{background:var(--ro)}.lex .aH{background:#22694f}
+#glocke{width:min(300px,60vw);display:block;margin:0 auto;transform-origin:50% 8%}.laut{animation:l 1.1s ease-in-out 7}@keyframes l{0%,100%{transform:rotate(0)}25%{transform:rotate(16deg)}75%{transform:rotate(-16deg)}}
+@media(max-width:560px){.gaps{columns:2!important}#angst i{width:9px}.kopfz svg{width:66px}.opt{font-size:16px}}
+
+.stein{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;background:#d9d5e2;border-radius:10px;padding:12px;margin:8px 0;color:#241b35}
+.stein b{background:#fff;border-radius:5px;padding:4px 10px;font-size:1.45em;line-height:1.2}
+.key{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0;justify-content:center}
+.key span{border:1px solid #a79fba;border-radius:4px;padding:2px 6px;font-size:.88em;background:#fff;color:#241b35}.key b{margin-right:5px;color:#c2303a}
+.klein{font-size:.88em;margin:4px 0}
+.regal{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.regal span{background:#e2efe9;border-radius:6px 6px 14px 14px;padding:7px 12px;text-align:center;color:#241b35}.regal i{display:block;font-style:normal;font-weight:700;color:#22694f;font-size:1.15em}
+.spiegel{background:#dfe5f2;border:5px solid #5a6fa3;border-radius:14px;padding:14px;margin:8px 0;text-align:center;color:#241b35}.spiegel span{display:inline-block;transform:scaleX(-1);font-size:1.12em;font-weight:700}
+.tafel{display:grid;grid-template-columns:repeat(3,48px);gap:5px;justify-content:center;background:#6b6480;border-radius:24px 30px 20px 34px;padding:14px;width:182px;margin:10px auto}.tafel b{background:#fff;color:#241b35;border-radius:5px;height:44px;line-height:44px;text-align:center;font-size:1.4em}
+.gaps{columns:3;column-gap:18px;background:#f7efcf;border-radius:8px;padding:12px 12px 12px 36px;margin:8px 0;color:#241b35}.gaps li{font-size:1.1em;margin:2px 0}.gaps u{color:#c2303a}
+.proof{list-style:none;padding:0;margin:8px 0}.proof li{border-bottom:1px solid #c9c2d8;padding:4px 0}.proof b{display:inline-block;width:1.7em;text-align:center;background:#241b35;color:#fff;border-radius:4px;margin-right:9px}
+.telegramm{background:#f7efcf;border-radius:4px;padding:12px;text-align:center;font-size:1.15em;margin:8px 0;color:#241b35}.telegramm b{white-space:nowrap;margin:0 4px}
+
+</style>
+<template id="tM"><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Knoblauch</b> <em class="aV">Volksglaube</em><br>In vielen Gegenden Europas hängte man ihn an Türen und Fenster. „Dracula“ machte ihn weltberühmt.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Mohnkörner</b> <em class="aV">Volksglaube</em><br>Der Vampir muss jedes Korn einzeln zählen. Bis er fertig ist, wird es hell.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Holzpfahl</b> <em class="aV">Volksglaube</em><br>Er soll den Toten im Grab festhalten. Maria Theresia ließ solche Grabschändung verbieten.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Wildrosenzweig</b> <em class="aE">aus einer Geschichte</em><br>Van Helsing erklärt im Roman: Ein Zweig auf dem Sarg hält Dracula darin fest.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Spiegel</b> <em class="aE">aus einer Geschichte</em><br>In „Dracula“ fehlt das Spiegelbild des Grafen. So kommt ihm Jonathan Harker auf die Spur.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Morgensonne</b> <em class="aE">aus einer Geschichte</em><br>Vernichtet den Vampir im Stummfilm „Nosferatu“ von 1922.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Brief der Verzeihung</b> <em class="aE">aus einer Geschichte</em><br>Bischof Hugo ließ ihn einem Toten auf die Brust legen. Danach war Ruhe.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Beim Namen rufen</b> <em class="aV">Volksglaube</em><br>Wer den Werwolf dreimal beim Taufnamen ruft, gibt ihm in deutschen Sagen die Menschengestalt zurück.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Eisen und Stahl</b> <em class="aV">Volksglaube</em><br>In Sagen wirft man etwas aus Stahl über den Wolf, dann muss er sich zeigen.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Seine Kleider</b> <em class="aE">aus einer Geschichte</em><br>Mit ihnen wird Bisclavret wieder ein Mensch.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Lanze des Knechts</b> <em class="aE">aus einer Geschichte</em><br>Verletzt den Wolf am Hals. Am Morgen hat der Soldat dieselbe Wunde.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Silberknauf</b> <em class="aE">aus einer Geschichte</em><br>Besiegt den Werwolf im Hollywoodfilm von 1941.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Eisenhut</b> <em class="aE">aus einer Geschichte</em><br>Im Film blüht er bei Vollmond. In Wirklichkeit ist er stark giftig. Niemals anfassen!</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Stock und Licht</b> <em class="aV">Volksglaube</em><br>Nachtwächter hatten beides dabei. Gegen echte Wölfe half vor allem Lärm.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Kraut Moly</b> <em class="aE">aus einer Geschichte</em><br>Schwarze Wurzel, weiße Blüte. Hermes gibt es Odysseus gegen Kirkes Trank.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Besen vor der Tür</b> <em class="aV">Volksglaube</em><br>Quer über die Schwelle gelegt. Die Hexe, so hieß es, kann nicht darüber.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Hufeisen</b> <em class="aV">Volksglaube</em><br>Eisen über der Tür galt als Schutz vor allem, was zaubert.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Johanniskraut</b> <em class="aV">Volksglaube</em><br>Am Johannistag gepflückt und ans Fenster gehängt.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Silberne Knöpfe</b> <em class="aE">aus einer Geschichte</em><br>Der Jäger im Grimm-Märchen „Die zwei Brüder“ lädt damit sein Gewehr.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Salz</b> <em class="aV">Volksglaube</em><br>Ein Kreis aus Salz sollte Zauber abhalten. Heute hilft es vor allem der Suppe.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Nachfragen</b> <em class="aH">hilft wirklich</em><br>„Woher weißt du das?“ Damit begann das Ende vieler Gerüchte.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Beweise</b> <em class="aH">hilft wirklich</em><br>Johannes Kepler prüfte jede Aussage. So kam seine Mutter frei.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Zusammenhalten</b> <em class="aH">hilft wirklich</em><br>Eurylochos warnt, Odysseus geht los. Allein schafft es keiner.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#c2303a"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#241b35" stroke-width="2.5"/></g></svg><b>Mut zum Widerspruch</b> <em class="aH">hilft wirklich</em><br>Friedrich Spee schrieb 1631 gegen die Hexenprozesse, als das gefährlich war.</li></template>
+<template id="tL"><h2>Quellen und Erzählungen</h2><p><b>Ovid: Metamorphosen. Lateinisch/Deutsch. Übersetzt und herausgegeben von Michael von Albrecht. Stuttgart: Reclam 1994 (Universal-Bibliothek 1360).</b><br>ISBN 978-3-15-001360-1. Zweisprachige Standardausgabe mit Prosaübersetzung. Enthält Lykaons Verwandlung in Buch 1. Grundlage für Level 1.</p><p><b>Homer: Odyssee. Übersetzt von Johann Heinrich Voß. Online bei Projekt Gutenberg-DE.</b><br>Die klassische deutsche Übersetzung, frei im Netz lesbar und deshalb ohne ISBN. Die Kirke-Episode steht im 10. Gesang. Grundlage für Level 2.</p><p><b>Petronius Arbiter: Satyrica. Übersetzt und herausgegeben von Karl-Wilhelm Weeber. Ditzingen: Reclam 2018 (Universal-Bibliothek 19553).</b><br>ISBN 978-3-15-019553-6. Römischer Schelmenroman mit der Werwolfgeschichte des Niceros (Kapitel 61–62). Nur für Erwachsene, da das Werk viele derbe Szenen enthält. Grundlage für Level 3.</p><p><b>Philostratos: Das Leben des Apollonios von Tyana. Griechisch-deutsch. Herausgegeben von Vroni Mumprecht. Berlin/Boston: De Gruyter 2014 (Sammlung Tusculum; zuerst 1983).</b><br>ISBN 978-3-11-036115-5. Lebensbeschreibung eines antiken Wundermannes. Buch 4, Kapitel 25 erzählt von der Empuse in Korinth. Grundlage für Level 4.</p><p><b>Marie de France: Lais. Altfranzösisch/Deutsch. Herausgegeben von Philipp Jeserich. Stuttgart: Reclam 2015 (Universal-Bibliothek 19182).</b><br>ISBN 978-3-15-019182-8. Sechs höfische Verserzählungen, darunter „Bisclavret“. Handlich, zweisprachig und gut für das Vorlesen von Auszügen. Grundlage für Level 5.</p><p><b>Spee, Friedrich von: Cautio Criminalis oder Rechtliches Bedenken wegen der Hexenprozesse. Übersetzt von Joachim-Friedrich Ritter. München: dtv (dtv 30782).</b><br>ISBN 978-3-423-30782-6. Die mutige Streitschrift von 1631 gegen Folter und Hexenprozesse. Einzelne Fragen eignen sich als Quelle ab Klasse 8. Hintergrund zu Level 7.</p><p><b>Grimm, Jacob und Wilhelm: Kinder- und Hausmärchen. Band 1: Märchen Nr. 1–86. Herausgegeben von Heinz Rölleke. Ditzingen: Reclam (Universal-Bibliothek 14673).</b><br>ISBN 978-3-15-014673-6. Ausgabe letzter Hand. Enthält „Hänsel und Gretel“ (Nr. 15) und „Die zwei Brüder“ (Nr. 60) mit den silbernen Knöpfen. Zu Level 9.</p><p><b>Stoker, Bram: Dracula. Roman. Übersetzt von Ulrich Bossier. Nachwort von Elmar Schenkel. Ditzingen: Reclam 2020 (Reclam Taschenbuch 20352).</b><br>ISBN 978-3-15-020352-1. Der Roman, der den Vampir zum Grafen machte. Neuere Übersetzung, für geübte Jugendliche und Erwachsene. Grundlage für Level 9.</p>
+<h2>Kinderbücher zum Weiterlesen</h2><p><b>Preußler, Otfried: Die kleine Hexe. Mit Illustrationen von Winnie Gebhardt-Gayler. Stuttgart: Thienemann 1957 und öfter.</b><br>ISBN 978-3-522-10580-4. Eine junge Hexe will gut sein und nimmt das ernster, als den großen Hexen lieb ist. Ab 6 Jahren zum Vorlesen, später zum Selbstlesen. Zu Level 10.</p><p><b>Sommer-Bodenburg, Angela: Der kleine Vampir. Mit Illustrationen von Amelie Glienke. Reinbek: Rowohlt 1979 und öfter.</b><br>ISBN 978-3-499-20216-2. Anton liebt Gruselgeschichten, bis ein echter Vampir auf der Fensterbank sitzt. Erster Band einer langen Reihe über eine Freundschaft. Zu Level 10.</p>
+<h2>Sachbücher und Forschung</h2><p><b>Behringer, Wolfgang: Hexen. Glaube, Verfolgung, Vermarktung. 8. Auflage. München: C.H.Beck 2024 (C.H.BECK Wissen 2082).</b><br>ISBN 978-3-406-82428-9. Knapper, zuverlässiger Überblick vom Hexenglauben bis zur heutigen Vermarktung. Beste Vorbereitung für Lehrkräfte. Zu Level 7.</p><p><b>Bohn, Thomas M.: Der Vampir. Ein europäischer Mythos. Köln u. a.: Böhlau 2016.</b><br>ISBN 978-3-412-50180-8. Der Gießener Osteuropahistoriker zeigt, wie der Vampir zur Figur „des Ostens“ gemacht wurde. Zu Level 6 und 8.</p><p><b>Ogden, Daniel: The Werewolf in the Ancient World. Oxford: Oxford University Press 2021.</b><br>ISBN 978-0-19-885431-9. Erste Monographie zum Werwolf in der Antike, mit ausführlichen Quellentexten. Englisch. Zu Level 1, 3 und 5.</p><p><b>Rublack, Ulinka: Der Astronom und die Hexe. Johannes Kepler und seine Zeit. Übersetzt von Hainer Kober. Stuttgart: Klett-Cotta 2018.</b><br>ISBN 978-3-608-98126-1. Packend erzählte Geschichte des Prozesses gegen Katharina Kepler, aus den Akten gearbeitet. Zu Level 7. Taschenbuch 2020: ISBN 978-3-608-98243-5.</p></template>
+<script>
+{
+const D=[
+{
+"n": 1,
+"t": "Der König, der zum Wolf wurde",
+"ort": "Arkadien, Griechenland",
+"zeit": "Antike · erzählt um 8 n. Chr.",
+"w": "W",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#5a6fa3\"/><g transform=\"translate(16 16) scale(.68)\"><path fill=\"#fff\" d=\"M18 34 L34 50 L50 24 L66 50 L82 34 L76 72 H24 Z\"/><rect fill=\"#241b35\" x=\"24\" y=\"75\" width=\"52\" height=\"8\" rx=\"2\"/><circle cx=\"18\" cy=\"31\" r=\"5\" fill=\"#241b35\"/><circle cx=\"50\" cy=\"20\" r=\"5\" fill=\"#241b35\"/><circle cx=\"82\" cy=\"31\" r=\"5\" fill=\"#241b35\"/><path d=\"M36 60 l6 4 -6 3z M64 60 l-6 4 6 3z\" fill=\"#241b35\"/><\/g><\/svg>",
+"quelle": "Ovid, Metamorphosen, Buch 1, Verse 209–243",
+"text": [
+"Jupiter, der höchste Gott, hat gehört, dass die Menschen immer grausamer werden. Verkleidet als Wanderer steigt er vom Olymp herab und kommt abends nach Arkadien, in das Haus des Königs Lykaon.",
+"Jupiter gibt ein Zeichen, dass ein Gott da ist. Das Volk betet. Lykaon aber lacht: „Das will ich prüfen!“ Er plant, den Gast nachts im Schlaf zu töten. Vorher setzt er ihm ein verbotenes Mahl vor: Fleisch von einem Menschen, einem Gefangenen.",
+"Da lässt Jupiter das Haus in Flammen zusammenstürzen. Lykaon flieht aufs stille Feld. Er will sprechen, doch er kann nur noch heulen. Seine Kleider werden zu zottigem Fell, seine Arme zu Beinen. Er ist ein Wolf. Nur eines bleibt gleich: das graue Haar, der wilde Blick und die leuchtenden Augen."
+],
+"tasks": [
+{
+"t": "order",
+"q": "Bringe Lykaons Geschichte in die richtige Reihenfolge.",
+"i": [
+"Jupiter wandert verkleidet auf die Erde.",
+"Das Volk betet, doch Lykaon lacht.",
+"Lykaon setzt dem Gast ein verbotenes Mahl vor.",
+"Das Haus stürzt in Flammen zusammen.",
+"Lykaon will sprechen und kann nur noch heulen."
+]
+},
+{
+"t": "mc",
+"q": "Woran erkennt man den Wolf noch als Lykaon?",
+"o": [
+"An der Krone, die er weiter trägt",
+"Am grauen Haar und am wilden Blick",
+"An der Stimme, die noch sprechen kann",
+"Am Königsmantel, der nicht verschwindet"
+],
+"a": 1,
+"e": "Ovid zeigt: Der Wolf war schon vorher in ihm. Die Verwandlung macht seine Grausamkeit nur sichtbar."
+},
+{
+"t": "mc",
+"q": "Welche Regel bricht Lykaon? In der Antike galt sie als heilig.",
+"o": [
+"Könige müssen selbst kochen",
+"Nachts darf niemand reisen",
+"Gäste stehen unter Schutz",
+"Wölfe darf man nicht jagen"
+],
+"a": 2,
+"e": "Das Gastrecht war heilig: Wer anklopft, wird bewirtet und beschützt. Lykaon tut das Gegenteil."
+}
+],
+"lock": "Eine Inschrift aus Arkadien. Übertragt die griechischen Buchstaben mit Hilfe der Tabelle.",
+"lh": "<div class=\"stein\"><b>Ρ<\/b><b>Ε<\/b><b>Σ<\/b><b>Π<\/b><b>Ε<\/b><b>Κ<\/b><b>Τ<\/b><\/div><div class=\"key\"><span><b>Α<\/b>A<\/span><span><b>Β<\/b>B<\/span><span><b>Γ<\/b>G<\/span><span><b>Δ<\/b>D<\/span><span><b>Ε<\/b>E<\/span><span><b>Ι<\/b>I<\/span><span><b>Κ<\/b>K<\/span><span><b>Λ<\/b>L<\/span><span><b>Μ<\/b>M<\/span><span><b>Ν<\/b>N<\/span><span><b>Ο<\/b>O<\/span><span><b>Π<\/b>P<\/span><span><b>Ρ<\/b>R<\/span><span><b>Σ<\/b>S<\/span><span><b>Τ<\/b>T<\/span><\/div>",
+"word": "RESPEKT",
+"tips": [
+"Das Ρ sieht aus wie ein P, klingt aber wie R.",
+"Das Wort sagt, was Lykaon vor seinem Gast fehlt. Es beginnt mit RES."
+],
+"alt": "In dieser Geschichte hilft kein Kraut. Der Mensch macht sich selbst zum Ungeheuer.",
+"echt": "Respekt: Gäste, Fremde und Schwächere achten.",
+"seal": [
+"R",
+6
+],
+"links": [
+[
+"Ovid: Lykaon, deutscher Text (Projekt Gutenberg-DE)",
+"https://projekt-gutenberg.org/authors/ovid/books/metamorphosen/chapter/4"
+],
+[
+"Werwolf im Klexikon, dem Kinderlexikon",
+"https://klexikon.zum.de/index.php?title=Werwolf"
+]
+]
+},
+{
+"n": 2,
+"t": "Kirkes Zaubertrank",
+"ort": "Insel Aiaia",
+"zeit": "Antike · um 700 v. Chr.",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><path fill=\"#fff\" d=\"M26 22 H74 C74 46 64 56 54 58 V74 H68 V82 H32 V74 H46 V58 C36 56 26 46 26 22 Z\"/><path d=\"M31 27 H69 C69 33 68 37 67 39 C58 35 44 43 33 38 C32 35 31 31 31 27Z\" fill=\"#241b35\"/><circle cx=\"42\" cy=\"14\" r=\"4\" fill=\"#241b35\"/><circle cx=\"54\" cy=\"9\" r=\"3\" fill=\"#241b35\"/><circle cx=\"60\" cy=\"16\" r=\"2.5\" fill=\"#241b35\"/><\/g><\/svg>",
+"quelle": "Homer, Odyssee, 10. Gesang, Verse 210–399",
+"text": [
+"Auf der Heimfahrt von Troja landet Odysseus auf einer fremden Insel. Er schickt die Hälfte seiner Männer aus. Im Wald finden sie ein steinernes Haus. Zahme Wölfe und Löwen wedeln mit dem Schwanz. Drinnen singt Kirke, die Zauberin, am Webstuhl.",
+"Sie lädt die Männer ein und mischt ein Mittel in Käse, Mehl, Honig und Wein. Dann berührt sie sie mit ihrem Stab: Alle werden zu Schweinen, doch ihr Verstand bleibt der alte. Nur Eurylochos ist misstrauisch draußen geblieben. Er rennt zurück und warnt Odysseus.",
+"Odysseus will seine Freunde retten. Unterwegs trifft er den Gott Hermes. Der gräbt ihm ein Kraut aus: Moly, mit schwarzer Wurzel und milchweißer Blüte. So wirkt der Trank nicht. Kirke staunt, gibt nach und verwandelt die Männer zurück. Später hilft sie Odysseus sogar mit gutem Rat."
+],
+"tasks": [
+{
+"t": "pairs",
+"q": "Wer macht was? Finde die Paare.",
+"p": [
+[
+"Kirke",
+"mischt den Zaubertrank"
+],
+[
+"Eurylochos",
+"bleibt draußen und warnt"
+],
+[
+"Hermes",
+"gräbt das Kraut aus"
+],
+[
+"Odysseus",
+"geht los, um die Freunde zu retten"
+]
+]
+},
+{
+"t": "find",
+"q": "In diesem Bericht stecken vier Fehler. Tippe sie an.",
+"s": "Kirke wohnt in einem {hölzernen|steinernen} Haus. Ihre Löwen sind {wild|zahm}. Die Männer werden zu Schweinen, behalten aber ihren Verstand. Hermes schenkt Odysseus das Kraut Moly. Es hat eine {rote|schwarze} Wurzel und eine {blaue|milchweiße} Blüte."
+},
+{
+"t": "mc",
+"q": "Was wäre passiert, wenn auch Eurylochos ins Haus gegangen wäre?",
+"o": [
+"Kirke hätte alle sofort freigelassen",
+"Niemand hätte Odysseus gewarnt",
+"Die Löwen hätten Kirke verjagt",
+"Hermes wäre selbst zum Schwein geworden"
+],
+"a": 1,
+"e": "Nicht nur das Kraut hilft. Einer ist vorsichtig, einer holt Hilfe, einer geht los. Erst zusammen klappt die Rettung."
+}
+],
+"lock": "Kirkes Kräuterregal ist durcheinandergeraten. Ordnet die Krüge nach ihren Nummern und lest die Anfangsbuchstaben.",
+"lh": "<div class=\"regal\"><span><i>4<\/i>Ulmenrinde<\/span><span><i>2<\/i>Ringelblume<\/span><span><i>7<\/i>Efeu<\/span><span><i>1<\/i>Fenchel<\/span><span><i>5<\/i>Nachtkerze<\/span><span><i>3<\/i>Eisenkraut<\/span><span><i>6<\/i>Dill<\/span><\/div>",
+"word": "FREUNDE",
+"tips": [
+"Beginnt mit Krug 1, dem Fenchel.",
+"Das Wort sagt, wen Odysseus retten will."
+],
+"alt": "Moly, das Zauberkraut mit schwarzer Wurzel und weißer Blüte.",
+"echt": "Freunde: vorsichtig sein, Bescheid sagen, Hilfe holen.",
+"seal": [
+"N",
+1
+],
+"links": [
+[
+"Homer: Kirke, deutscher Text von Voß (Projekt Gutenberg-DE)",
+"https://projekt-gutenberg.org/authors/homer/books/odyssee/chapter/27"
+],
+[
+"So geht die Geschichte weiter (nächstes Kapitel)",
+"https://projekt-gutenberg.org/authors/homer/books/odyssee/chapter/28"
+]
+]
+},
+{
+"n": 3,
+"t": "Vollmond auf dem Friedhof",
+"ort": "Süditalien",
+"zeit": "Römisches Reich · 1. Jh. n. Chr.",
+"w": "W",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#5a6fa3\"/><g transform=\"translate(16 16) scale(.68)\"><circle cx=\"58\" cy=\"36\" r=\"24\" fill=\"#fff\"/><circle cx=\"50\" cy=\"30\" r=\"4\" fill=\"#241b35\" opacity=\".35\"/><circle cx=\"66\" cy=\"42\" r=\"5\" fill=\"#241b35\" opacity=\".35\"/><path fill=\"#241b35\" d=\"M14 86 V60 a13 13 0 0 1 26 0 V86 Z M52 86 V68 a10 10 0 0 1 20 0 V86 Z\"/><rect fill=\"#241b35\" x=\"6\" y=\"84\" width=\"88\" height=\"5\"/><path d=\"M27 58 v14 M21 63 h12\" stroke=\"#fff\" stroke-width=\"3\"/><\/g><\/svg>",
+"quelle": "Petron, Satyrica, Kapitel 61–62",
+"text": [
+"Bei einem Festessen erzählt Niceros eine Geschichte, die er selbst erlebt haben will: Nachts wollte er seine Freundin Melissa besuchen. Ein Soldat begleitete ihn. Der Mond schien so hell wie die Sonne am Mittag.",
+"Bei den Gräbern an der Straße blieb der Soldat stehen. Er zog sich aus, legte die Kleider an den Weg und pinkelte im Kreis um sie herum. Plötzlich war er ein Wolf! Er heulte und rannte in den Wald. Niceros wollte die Kleider aufheben, doch sie waren zu Stein geworden.",
+"Voller Angst lief er zu Melissa. Sie sagte: „Wärst du nur früher gekommen! Ein Wolf war bei unseren Schafen. Aber unser Knecht hat ihn mit der Lanze am Hals getroffen.“ Am Morgen lag dort, wo die Kleider gewesen waren, nur noch Blut. Und zu Hause lag der Soldat im Bett. Ein Arzt verband ihm den Hals."
+],
+"tasks": [
+{
+"t": "sort",
+"q": "Spurensuche: Was spricht dafür, dass der Soldat der Wolf ist? Was sagt darüber nichts aus?",
+"b": [
+"Spur",
+"keine Spur"
+],
+"i": [
+[
+"Der Soldat hat eine Wunde am Hals.",
+0
+],
+[
+"Der Wolf wurde am Hals getroffen.",
+0
+],
+[
+"Der Mond scheint hell.",
+1
+],
+[
+"Wo die Kleider lagen, ist Blut.",
+0
+],
+[
+"Niceros besucht Melissa.",
+1
+],
+[
+"Melissa hält Schafe.",
+1
+]
+],
+"e": "Wunde und Lanzenstich passen zusammen. Trotzdem: Wir haben nur Niceros’ Wort, und der erzählt bei einem Fest."
+},
+{
+"t": "mc",
+"q": "Die Römer nannten einen Werwolf „versipellis“. Was heißt das wohl?",
+"o": [
+"Mondgesicht",
+"Fellwender",
+"Schafsfreund",
+"Nachtläufer"
+],
+"a": 1,
+"e": "vertere heißt wenden, pellis heißt Fell. Man stellte sich vor, dass so jemand seine Haut umdreht."
+},
+{
+"t": "mc",
+"q": "Warum sollte man bei dieser Geschichte vorsichtig sein?",
+"o": [
+"Weil es in Italien keine Schafe gab",
+"Weil Lanzen damals verboten waren",
+"Weil Soldaten nie krank wurden",
+"Weil nur ein einziger Zeuge erzählt"
+],
+"a": 3,
+"e": "Eine Gruselgeschichte beim Abendessen ist kein Beweis. Petron macht sich über seinen Erzähler sogar ein bisschen lustig."
+}
+],
+"lock": "Auf dem Meilenstein stehen römische Zahlen. Jede Zahl steht für einen Buchstaben: I = A, II = B, III = C …",
+"lh": "<div class=\"stein\"><b>XIX<\/b><b>XVI<\/b><b>XXI<\/b><b>XVIII<\/b><b>V<\/b><b>XIV<\/b><\/div><div class=\"key\"><span><b>A<\/b>1<\/span><span><b>B<\/b>2<\/span><span><b>C<\/b>3<\/span><span><b>D<\/b>4<\/span><span><b>E<\/b>5<\/span><span><b>F<\/b>6<\/span><span><b>G<\/b>7<\/span><span><b>H<\/b>8<\/span><span><b>I<\/b>9<\/span><span><b>J<\/b>10<\/span><span><b>K<\/b>11<\/span><span><b>L<\/b>12<\/span><span><b>M<\/b>13<\/span><span><b>N<\/b>14<\/span><span><b>O<\/b>15<\/span><span><b>P<\/b>16<\/span><span><b>Q<\/b>17<\/span><span><b>R<\/b>18<\/span><span><b>S<\/b>19<\/span><span><b>T<\/b>20<\/span><span><b>U<\/b>21<\/span><span><b>V<\/b>22<\/span><span><b>W<\/b>23<\/span><span><b>X<\/b>24<\/span><span><b>Y<\/b>25<\/span><span><b>Z<\/b>26<\/span><\/div><p class=\"klein\">I = 1, V = 5, X = 10. IV = 4, IX = 9.<\/p>",
+"word": "SPUREN",
+"tips": [
+"XIX ist 19. Der 19. Buchstabe im Alphabet ist S.",
+"Das Wort sagt, wonach Detektive suchen."
+],
+"alt": "Die Lanze des Knechts und die versteinerten Kleider, die niemand anrühren soll.",
+"echt": "Spuren lesen: genau hinsehen und Zeugen prüfen.",
+"seal": [
+"G",
+8
+],
+"links": [
+[
+"Interview über Werwölfe in der Antike (englisch)",
+"https://www.worldhistory.org/article/1751/interview-the-werewolf-in-the-ancient-world-by-dan"
+],
+[
+"Aufsatz zur Werwolfgeschichte bei Petron (Universität Heidelberg, für Lehrkräfte)",
+"https://archiv.ub.uni-heidelberg.de/volltextserver/id/eprint/22979/contents"
+]
+]
+},
+{
+"n": 4,
+"t": "Die Braut, die nicht essen wollte",
+"ort": "Korinth, Griechenland",
+"zeit": "Antike · aufgeschrieben um 220 n. Chr.",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#c2303a\"/><g transform=\"translate(16 16) scale(.68)\"><circle cx=\"50\" cy=\"60\" r=\"25\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path fill=\"#241b35\" d=\"M36 14 H64 L72 25 L50 42 L28 25 Z\"/><path d=\"M28 25 H72 M42 25 L50 42 L58 25\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M80 48 l8 -4 M82 60 h9 M20 48 l-8 -4 M18 60 h-9\" stroke=\"#241b35\" stroke-width=\"3\"/><\/g><\/svg>",
+"quelle": "Philostratos, Das Leben des Apollonios von Tyana, Buch 4, Kapitel 25",
+"text": [
+"Der junge Menippos lernt bei Korinth eine schöne, reiche Fremde kennen. Er ist so verliebt, dass er sie schon bald heiraten will. Die Festtafel glänzt von Gold und Silber. Köche und Diener eilen umher.",
+"Da kommt der weise Apollonios als Gast. Er sieht sich um und fragt: „Wem gehört das alles, dir oder der Braut?“ „Der Braut“, sagt Menippos, „mir gehört nur mein Mantel.“ Apollonios antwortet: „Nichts davon ist echt. Es sieht nur so aus. Deine Braut ist eine Empuse, ein Wesen, das sich von jungen Menschen ernährt.“",
+"Die Braut schimpft und will ihn hinauswerfen. Doch plötzlich sind die Goldbecher leicht wie Luft. Becher, Köche und Diener verschwinden. Apollonios fragt weiter und lässt nicht locker. Da gibt sie zu, was sie ist: Sie wollte Menippos nur füttern, um ihn am Ende selbst zu verschlingen."
+],
+"tasks": [
+{
+"t": "chat",
+"q": "Du bist Apollonios. Welche Frage hilft wirklich weiter?",
+"c": [
+{
+"m": "Menippos: „Ist sie nicht wunderbar? Morgen ist Hochzeit!“",
+"o": [
+"„Wie gut kennst du sie eigentlich?“",
+"„Darf ich auch Kuchen haben?“"
+],
+"a": 0,
+"e": "Gut. Die Frage ist freundlich und bringt ihn zum Nachdenken."
+},
+{
+"m": "Braut: „Alles hier ist echtes Gold!“",
+"o": [
+"„Du bist böse, das sieht man doch!“",
+"„Dürfen wir einen Becher in die Hand nehmen?“"
+],
+"a": 1,
+"e": "Genau. Du prüfst, statt zu beschimpfen. Der Becher ist leicht wie Luft."
+},
+{
+"m": "Braut: „Wer so fragt, hat hier nichts zu suchen!“",
+"o": [
+"„Entschuldigung, dann frage ich nicht mehr.“",
+"„Warum macht dich meine Frage wütend?“"
+],
+"a": 1,
+"e": "Richtig. Wer auf Fragen nur schimpft, hat vielleicht etwas zu verbergen."
+}
+]
+},
+{
+"t": "sort",
+"q": "Echt oder nur Schein? Sortiere nach der Geschichte.",
+"b": [
+"echt",
+"Schein"
+],
+"i": [
+[
+"die goldenen Becher",
+1
+],
+[
+"Menippos’ Mantel",
+0
+],
+[
+"die Köche und Diener",
+1
+],
+[
+"Apollonios’ Sorge um Menippos",
+0
+],
+[
+"die Liebe der Braut",
+1
+]
+],
+"e": "Alles Glänzende ist hier Täuschung. Echt ist nur das Unscheinbare."
+},
+{
+"t": "mc",
+"q": "Womit besiegt Apollonios die Empuse?",
+"o": [
+"Mit einem Schwert",
+"Mit Knoblauch",
+"Mit hartnäckigen Fragen",
+"Mit einem Zauberspruch"
+],
+"a": 2,
+"e": "Keine Waffe, kein Kraut. Er schaut genau hin und fragt nach, bis die Täuschung zerfällt."
+}
+],
+"lock": "Vampire haben kein Spiegelbild, dieser Satz schon. Haltet einen Spiegel daneben oder lest von rechts nach links. Welches Wort fehlt?",
+"lh": "<div class=\"spiegel\"><span>Apollonios siegt, weil er nicht aufhört, _ _ _ _ _ _ zu stellen.<\/span><\/div>",
+"word": "FRAGEN",
+"tips": [
+"Der Satz beginnt rechts mit „Apollonios siegt“.",
+"Das Wort hat sechs Buchstaben, beginnt mit F und endet oft mit „?“."
+],
+"alt": "Die Täuschung beim Namen nennen: Dann verschwindet sie.",
+"echt": "Fragen stellen, auch wenn sich jemand darüber ärgert.",
+"seal": [
+"E",
+9
+],
+"links": [
+[
+"Buchseite zur griechisch-deutschen Ausgabe (De Gruyter)",
+"https://www.degruyterbrill.com/document/doi/10.1515/9783110361582/html"
+],
+[
+"Warum der Vampir des Volksglaubens nicht beißt (wissenschaft.de)",
+"https://wissenschaft.de/tag/vampir"
+]
+]
+},
+{
+"n": 5,
+"t": "Der gute Werwolf",
+"ort": "Bretagne, Frankreich",
+"zeit": "Mittelalter · um 1170",
+"w": "W",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#5a6fa3\"/><g transform=\"translate(16 16) scale(.68)\"><path fill=\"#241b35\" d=\"M8 78 C12 60 28 54 50 54 C72 54 88 60 92 78 L84 86 H16 Z\"/><path fill=\"#fff\" d=\"M36 14 L20 22 L14 40 L26 44 L29 36 V60 H71 V36 L74 44 L86 40 L80 22 L64 14 C60 22 40 22 36 14 Z\"/><path d=\"M50 22 V58\" stroke=\"#241b35\" stroke-width=\"2.5\"/><circle cx=\"55\" cy=\"32\" r=\"2\" fill=\"#241b35\"/><circle cx=\"55\" cy=\"42\" r=\"2\" fill=\"#241b35\"/><\/g><\/svg>",
+"quelle": "Marie de France, Lais: Bisclavret",
+"text": [
+"In der Bretagne lebt ein Ritter, beliebt beim König und bei den Nachbarn. Doch jede Woche verschwindet er für drei Tage. Seine Frau fragt so lange, bis er ihr alles anvertraut: „Dann bin ich ein Werwolf. Meine Kleider verstecke ich unter einem hohlen Stein. Ohne sie kann ich mich nicht zurückverwandeln.“",
+"Die Frau erschrickt. Sie bittet einen anderen Ritter, die Kleider zu stehlen. Ihr Mann bleibt ein Wolf und gilt als verschollen. Ein Jahr später jagt der König im Wald. Da läuft der Wolf auf ihn zu, fasst den Steigbügel und küsst ihm den Fuß. „Dieses Tier hat Verstand!“, ruft der König und nimmt es unter seinen Schutz.",
+"Am Hof ist der Wolf sanft zu allen. Nur zwei Menschen greift er an: den fremden Ritter und seine frühere Frau. Ein kluger Ratgeber sagt: „Das muss einen Grund haben. Fragt nach!“ So kommt die Wahrheit heraus. Man gibt dem Wolf die Kleider und lässt ihn allein. Kurz darauf schläft im Bett des Königs ein Ritter."
+],
+"tasks": [
+{
+"t": "order",
+"q": "Was geschieht zuerst, was zuletzt?",
+"i": [
+"Der Ritter verrät seiner Frau das Geheimnis.",
+"Die Kleider werden gestohlen.",
+"Der Wolf küsst dem König den Fuß.",
+"Der Wolf greift zwei Menschen an.",
+"Ein Ratgeber sagt: „Fragt nach!“",
+"Der Ritter bekommt seine Kleider zurück."
+]
+},
+{
+"t": "mc",
+"q": "Warum tötet der König den Wolf nicht?",
+"o": [
+"Der Wolf bittet wie ein Mensch um Gnade",
+"Der Wolf ist zu schnell für die Hunde",
+"Die Königin mag keine Jagd",
+"Der Wolf trägt eine goldene Kette"
+],
+"a": 0,
+"e": "Der König achtet auf das Verhalten und nicht auf das Fell. Deshalb erkennt er, dass mehr dahintersteckt."
+},
+{
+"t": "sort",
+"q": "Wer verhält sich hier „wie ein Mensch“, wer „wie ein Ungeheuer“? Sortiere die Taten.",
+"b": [
+"menschlich",
+"ungeheuerlich"
+],
+"i": [
+[
+"Der Wolf bedankt sich beim König.",
+0
+],
+[
+"Der Wolf ist sanft am Hof.",
+0
+],
+[
+"Die Frau lässt die Kleider stehlen.",
+1
+],
+[
+"Der Ratgeber sucht nach dem Grund.",
+0
+],
+[
+"Der fremde Ritter hilft beim Betrug.",
+1
+]
+],
+"e": "Marie de France dreht alles um: Der Wolf hat Anstand, und Menschen im feinen Gewand handeln gemein. Ihr dürft darüber streiten: Hatte die Frau vielleicht einfach Angst?"
+}
+],
+"lock": "Unter dem hohlen Stein liegt eine Tafel. Lest die Buchstaben wie eine Schnecke: oben links beginnen, im Uhrzeigersinn nach innen.",
+"lh": "<div class=\"tafel\"><b>V<\/b><b>E<\/b><b>R<\/b><b>E<\/b><b>N<\/b><b>T<\/b><b>U<\/b><b>A<\/b><b>R<\/b><\/div>",
+"word": "VERTRAUEN",
+"tips": [
+"Geht erst ganz nach rechts, dann nach unten.",
+"Das Wort sagt, was die Frau bricht und der König schenkt."
+],
+"alt": "Die eigenen Kleider: Sie geben dem Werwolf die Menschengestalt zurück.",
+"echt": "Vertrauen: auf das Verhalten achten, nicht auf das Aussehen.",
+"seal": [
+"A",
+2
+],
+"links": [
+[
+"Leseprobe der Reclam-Ausgabe, altfranzösisch und deutsch",
+"https://bilder.buecher.de/zusatz/42/42707/42707474_lese_1.pdf"
+],
+[
+"Marie de France auf Englisch (Project Gutenberg)",
+"https://gutenberg.org/ebooks/11417"
+]
+]
+},
+{
+"n": 6,
+"t": "Der Tote, der keine Ruhe fand",
+"ort": "Buckinghamshire, England",
+"zeit": "Mittelalter · um 1198",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#c2303a\"/><g transform=\"translate(16 16) scale(.68)\"><path fill=\"#fff\" d=\"M16 16 H76 C84 16 84 28 76 28 V84 H24 C16 84 16 72 24 72 V28 C14 28 12 16 16 16Z\"/><path d=\"M33 34 H68 M33 43 H68 M33 52 H60\" stroke=\"#241b35\" stroke-width=\"3.5\"/><circle cx=\"60\" cy=\"72\" r=\"11\" fill=\"#241b35\"/><path d=\"M54 72 l4 4 8 -9\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\"/><\/g><\/svg>",
+"quelle": "William von Newburgh, Geschichte der Engländer, Buch 5, Kapitel 22",
+"text": [
+"Der Mönch William schreibt eine Geschichte Englands. Darin steht ein seltsamer Bericht: In Buckinghamshire stirbt ein Mann und wird begraben. In der nächsten Nacht soll er wieder im Zimmer seiner Frau gestanden haben. Dann bei seinen Brüdern. Dann bei den Tieren im Stall.",
+"Die Menschen haben solche Angst, dass sie nachts gemeinsam wachen. Sie bitten die Kirche um Hilfe. Die Ratgeber des Bischofs Hugo von Lincoln sagen: „So etwas kennt man. Ihr müsst den Toten ausgraben und verbrennen.“",
+"Der Bischof findet das unwürdig. Er schreibt stattdessen einen Brief: Dem Toten seien seine Fehler verziehen. Man öffnet das Grab. Der Tote sieht aus wie am Tag der Beerdigung. Man legt ihm den Brief auf die Brust und schließt das Grab wieder. Von da an, so schreibt William, hat ihn niemand mehr gesehen."
+],
+"tasks": [
+{
+"t": "pairs",
+"q": "Wer schlägt was vor oder tut was?",
+"p": [
+[
+"Die Ratgeber",
+"wollen den Toten verbrennen"
+],
+[
+"Bischof Hugo",
+"schreibt einen Brief"
+],
+[
+"Die Dorfbewohner",
+"wachen nachts gemeinsam"
+],
+[
+"William",
+"schreibt den Bericht auf"
+]
+]
+},
+{
+"t": "mc",
+"q": "Was ist das Besondere an der Lösung des Bischofs?",
+"o": [
+"Sie ist besonders teuer",
+"Sie kommt ohne Gewalt aus",
+"Sie wirkt nur bei Vollmond",
+"Sie macht den Toten lebendig"
+],
+"a": 1,
+"e": "Alle rufen nach Feuer. Hugo findet einen friedlichen Weg, und die Angst hört auf."
+},
+{
+"t": "sort",
+"q": "Was ist im Bericht sicher, was ist nur erzählt? Sortiere.",
+"b": [
+"gut belegt",
+"nur erzählt"
+],
+"i": [
+[
+"William hat den Bericht aufgeschrieben.",
+0
+],
+[
+"Hugo war Bischof von Lincoln.",
+0
+],
+[
+"Der Tote ging nachts umher.",
+1
+],
+[
+"Der Tote bedrängte seine Frau.",
+1
+],
+[
+"Viele Menschen hatten Angst vor Wiedergängern.",
+0
+]
+],
+"e": "Dass Menschen etwas glaubten, ist belegt. Dass es wirklich geschah, ist es nicht. Diesen Unterschied macht jede gute Geschichtsforschung."
+}
+],
+"lock": "Der Brief des Bischofs ist alt, einige Buchstaben sind verblasst. Ergänzt jedes Wort. Die fehlenden Buchstaben ergeben von oben nach unten das Lösungswort.",
+"lh": "<ol class=\"gaps\"><li>Kla<u>&nbsp;&nbsp;&nbsp;<\/u>ier<\/li><li>Erd<u>&nbsp;&nbsp;&nbsp;<\/u><\/li><li>B<u>&nbsp;&nbsp;&nbsp;<\/u>uder<\/li><li>Mün<u>&nbsp;&nbsp;&nbsp;<\/u>e<\/li><li>G<u>&nbsp;&nbsp;&nbsp;<\/u>bet<\/li><li>Fr<u>&nbsp;&nbsp;&nbsp;<\/u>eden<\/li><li>Kirch<u>&nbsp;&nbsp;&nbsp;<\/u>of<\/li><li>St<u>&nbsp;&nbsp;&nbsp;<\/u>in<\/li><li>Mö<u>&nbsp;&nbsp;&nbsp;<\/u>ch<\/li><\/ol>",
+"word": "VERZEIHEN",
+"tips": [
+"Das erste Wort ist ein Musikinstrument mit Tasten.",
+"Das Wort sagt, was der Bischof in seinem Brief tut."
+],
+"alt": "Ein Brief mit Verzeihung, dem Toten auf die Brust gelegt.",
+"echt": "Verzeihen: Streit friedlich beenden, statt ihn anzuheizen.",
+"seal": [
+"H",
+4
+],
+"links": [
+[
+"William von Newburgh, Buch 5 (englisch, Fordham University)",
+"https://sourcebooks.web.fordham.edu/basis/williamofnewburgh-five.asp"
+],
+[
+"Forschungsaufsatz zu Williams Untoten (englisch, für Lehrkräfte)",
+"https://eprints.whiterose.ac.uk/id/eprint/197208/17/htad008.pdf"
+]
+]
+},
+{
+"n": 7,
+"t": "Der Prozess von Leonberg",
+"ort": "Leonberg und Güglingen, Württemberg",
+"zeit": "Frühe Neuzeit · 1615–1621",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><rect x=\"47\" y=\"16\" width=\"6\" height=\"64\" fill=\"#fff\"/><rect x=\"30\" y=\"80\" width=\"40\" height=\"6\" fill=\"#fff\"/><circle cx=\"50\" cy=\"16\" r=\"6\" fill=\"#241b35\"/><path d=\"M16 30 L84 22\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M18 30 L6 56 H30 Z M82 22 L70 48 H94 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M4 56 H32 A14 12 0 0 1 4 56Z M68 48 H96 A14 12 0 0 1 68 48Z\" fill=\"#241b35\"/><\/g><\/svg>",
+"quelle": "Gerichtsakten zum Fall Katharina Kepler, nach Rublack 2018",
+"text": [
+"Das hier ist kein Märchen, das ist wirklich passiert. Katharina Kepler lebt in Leonberg. Sie ist Witwe, kennt sich mit Heilkräutern aus und sagt, was sie denkt. 1615 behauptet eine Nachbarin: „Ihr Trank hat mich krank gemacht. Sie ist eine Hexe!“ Das Gerücht wächst. Plötzlich erinnern sich viele an alte Krankheiten und geben ihr die Schuld.",
+"1620 wird Katharina im Morgengrauen verhaftet. Sie ist über siebzig Jahre alt und muss mehr als ein Jahr in Haft bleiben. Ihr Sohn ist der berühmte Astronom Johannes Kepler. Er reist aus Linz an und verteidigt sie. Er prüft jede Aussage einzeln: Wer hat etwas gesehen? Wer war damals noch ein kleines Kind? Welche Krankheit hat eine ganz gewöhnliche Ursache?",
+"Man droht Katharina mit der Folter. Sie bleibt dabei: „Ich bin keine Hexe.“ Im Herbst 1621 kommt sie frei. Ein halbes Jahr später stirbt sie. Zehntausende andere in Europa hatten niemanden, der sie so verteidigte."
+],
+"tasks": [
+{
+"t": "chat",
+"q": "Du hilfst Johannes Kepler vor Gericht. Wähle die beste Antwort.",
+"c": [
+{
+"m": "Nachbarin: „Ich wurde krank, nachdem ich ihren Trank getrunken habe!“",
+"o": [
+"„Kann die Krankheit auch eine andere Ursache haben?“",
+"„Sie sind selbst eine Hexe!“"
+],
+"a": 0,
+"e": "Gut. „Danach“ heißt noch lange nicht „deswegen“."
+},
+{
+"m": "Zeuge: „Sie hat mich als Kind verzaubert, das weiß ich genau.“",
+"o": [
+"„Kinder sagen immer die Wahrheit.“",
+"„Wie alt waren Sie? Können Sie sich wirklich erinnern?“"
+],
+"a": 1,
+"e": "Genau so ging Kepler vor: Manche Zeugen waren damals zu klein, um sich zu erinnern."
+},
+{
+"m": "Vogt: „Aber alle im Ort reden darüber!“",
+"o": [
+"„Wenn alle reden, muss etwas dran sein.“",
+"„Hat es jemand mit eigenen Augen gesehen?“"
+],
+"a": 1,
+"e": "Ein Gerücht wird nicht wahrer, wenn viele es wiederholen."
+}
+]
+},
+{
+"t": "find",
+"q": "In diesem Zeitungsbericht stecken vier Fehler. Tippe sie an.",
+"s": "Katharina Kepler lebte in {Hamburg|Leonberg}. Sie kannte sich mit {Waffen|Heilkräutern} aus. Ihr Sohn Johannes war ein berühmter {Koch|Astronom}. Er prüfte die Aussagen der Zeugen. Am Ende wurde Katharina {verurteilt|freigesprochen}."
+},
+{
+"t": "mc",
+"q": "Wann fanden die meisten Hexenprozesse in Europa statt?",
+"o": [
+"In der Steinzeit",
+"Im frühen Mittelalter",
+"In der frühen Neuzeit",
+"Im 20. Jahrhundert"
+],
+"a": 2,
+"e": "Viele denken ans „finstere Mittelalter“. Tatsächlich war der Höhepunkt zwischen etwa 1560 und 1650, in der Zeit von Kepler und Galilei."
+}
+],
+"lock": "Streicht alle Aussagen, die nur Gerücht oder Gefühl sind. Was man nachprüfen kann, bleibt stehen. Dessen Buchstaben ergeben das Lösungswort.",
+"lh": "<ul class=\"proof\"><li><b>B<\/b>Im Protokoll steht das Datum der Verhaftung.<\/li><li><b>K<\/b>Alle sagen, dass sie komisch schaut.<\/li><li><b>E<\/b>Der Arzt hat die Krankheit aufgeschrieben.<\/li><li><b>W<\/b>Zwei Zeugen waren am selben Ort und erzählen dasselbe.<\/li><li><b>O<\/b>Mein Gefühl sagt, dass sie schuld ist.<\/li><li><b>E<\/b>Der Zeuge war laut Taufbuch damals drei Jahre alt.<\/li><li><b>L<\/b>Meine Tante hat gehört, dass jemand etwas sah.<\/li><li><b>I<\/b>Der Brief des Vogts liegt noch heute im Archiv.<\/li><li><b>S<\/b>Der Wetterbericht im Tagebuch passt zur Aussage.<\/li><li><b>T<\/b>Eine alte Frau mit Katze ist bestimmt eine Hexe.<\/li><li><b>E<\/b>Auf der Rechnung steht, welche Kräuter sie kaufte.<\/li><\/ul>",
+"word": "BEWEISE",
+"tips": [
+"Achtet auf Wörter wie „alle sagen“, „Gefühl“, „gehört“ und „bestimmt“.",
+"Vier Aussagen fallen weg, sieben bleiben. Das Wort beginnt mit B."
+],
+"alt": "Gegen „Hexen“ hängte man Kräuter und Besen an die Tür. Geholfen hat es niemandem.",
+"echt": "Beweise verlangen und Beschuldigte verteidigen.",
+"seal": [
+"F",
+5
+],
+"links": [
+[
+"Johannes Kepler vor dem Hexengericht (spektrum.de)",
+"https://www.spektrum.de/news/johannes-kepler-der-astronom-vor-dem-hexengericht/1963312"
+],
+[
+"Hexenverfolgung und Hexenwahn (Lernhelfer, Schülerlexikon)",
+"https://www.lernhelfer.de/schuelerlexikon/geschichte/artikel/hexenverfolgung-und-hexenwahn"
+],
+[
+"Friedrich Spee: Quelle für den Unterricht (Landesbildungsserver BW, PDF)",
+"https://www.schule-bw.de/faecher-und-schularten/gesellschaftswissenschaftliche-und-philosophische-faecher/landeskunde-landesgeschichte/module/epochen/neuzeit/krisen/hexen_ellwangen/t1.pdf"
+]
+]
+},
+{
+"n": 8,
+"t": "Der Arzt der Kaiserin",
+"ort": "Kisolova in Serbien und Wien",
+"zeit": "1725 und 1755",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#c2303a\"/><g transform=\"translate(16 16) scale(.68)\"><circle cx=\"42\" cy=\"40\" r=\"25\" fill=\"#fff\"/><circle cx=\"42\" cy=\"40\" r=\"25\" fill=\"none\" stroke=\"#241b35\" stroke-width=\"7\"/><path d=\"M61 59 L84 82\" stroke=\"#241b35\" stroke-width=\"11\" stroke-linecap=\"round\"/><g transform=\"translate(24 24) scale(.36)\" fill=\"#241b35\"><path d=\"M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z\"/><\/g><\/g><\/svg>",
+"quelle": "Bericht des Beamten Frombald, 1725; Gerard van Swieten, Abhandlung über Vampire, 1755",
+"text": [
+"1725 sterben im Dorf Kisolova kurz hintereinander neun Menschen. Einige sagen vor ihrem Tod, der verstorbene Bauer Peter Plogojowitz sei nachts zu ihnen gekommen. Der Beamte Frombald schreibt auf, was geschieht: Man öffnet das Grab. Der Tote sieht frisch aus. Die Dorfbewohner sind sicher: ein Vampir! Sie durchbohren ihn mit einem Pfahl. Die Zeitung in Wien druckt den Bericht, und halb Europa gruselt sich.",
+"Dreißig Jahre später gibt es wieder solche Meldungen, diesmal aus Mähren. Kaiserin Maria Theresia hat genug. Sie beauftragt ihren Leibarzt Gerard van Swieten. Der erklärt: Im kalten Boden, mit wenig Luft, verwesen Tote langsamer. Krankheiten sind ansteckend. Dafür braucht man keinen Vampir.",
+"Die Kaiserin verbietet daraufhin, Tote wegen solcher Ängste auszugraben und zu verstümmeln. Nicht der Pfahl hat die Vampire besiegt, sondern die Wissenschaft."
+],
+"tasks": [
+{
+"t": "seeds",
+"q": "Alter Volksglaube: Vampire müssen verstreute Mohnkörner zählen. Halte den Vampir auf! Tippe 15 Körner an, bevor er am Fenster ist."
+},
+{
+"t": "pairs",
+"q": "Was die Leute sahen, und wie man es heute erklärt. Finde die Paare.",
+"p": [
+[
+"Der Tote sieht frisch aus",
+"Kälte und wenig Luft bremsen die Verwesung"
+],
+[
+"Mehrere Leute sterben rasch hintereinander",
+"eine ansteckende Krankheit"
+],
+[
+"Nägel und Haare wirken gewachsen",
+"die Haut trocknet und zieht sich zurück"
+],
+[
+"Nachts drückt etwas auf die Brust",
+"ein Albtraum oder eine Schlafstarre"
+]
+]
+},
+{
+"t": "mc",
+"q": "Was ordnet Maria Theresia 1755 an?",
+"o": [
+"Jedes Haus braucht Knoblauch",
+"Alle Gräber werden bewacht",
+"Vampire bekommen Hausverbot in Wien",
+"Niemand darf Tote als „Vampire“ schänden"
+],
+"a": 3,
+"e": "Das Verbot stützte sich auf das Gutachten van Swietens."
+}
+],
+"lock": "Eine Geheimbotschaft für die Kaiserin. Jeder Buchstabe wurde im Alphabet um drei Stellen nach vorn geschoben, aus A wurde D. Schiebt ihn drei Stellen zurück!",
+"lh": "<div class=\"stein\"><b>Z<\/b><b>L<\/b><b>V<\/b><b>V<\/b><b>H<\/b><b>Q<\/b><\/div><div class=\"key\"><span>A<\/span><span>B<\/span><span>C<\/span><span>D<\/span><span>E<\/span><span>F<\/span><span>G<\/span><span>H<\/span><span>I<\/span><span>J<\/span><span>K<\/span><span>L<\/span><span>M<\/span><span>N<\/span><span>O<\/span><span>P<\/span><span>Q<\/span><span>R<\/span><span>S<\/span><span>T<\/span><span>U<\/span><span>V<\/span><span>W<\/span><span>X<\/span><span>Y<\/span><span>Z<\/span><\/div>",
+"word": "WISSEN",
+"tips": [
+"Aus Z wird W, denn Z, Y, X, W.",
+"Das Wort sagt, was van Swieten statt eines Pfahls benutzt."
+],
+"alt": "Pfahl, Knoblauch und Mohnkörner, die der Vampir zählen muss.",
+"echt": "Wissen: nach natürlichen Ursachen suchen.",
+"seal": [
+"A",
+7
+],
+"links": [
+[
+"Wien im Vampirfieber: Gerard van Swieten (wien.info)",
+"https://www.wien.info/de/vampires/wien-im-vampirfieber-1085216"
+],
+[
+"Van Swieten, Vampirjäger und Van-Helsing-Vorbild (ZDFheute)",
+"https://www.zdfheute.de/panorama/vampirjaeger-arzt-van-swieten-oesterreich-van-helsing-100.html"
+],
+[
+"Van Swietens Abhandlung „Vampyrismus“ auf Deutsch (Project Gutenberg)",
+"https://www.gutenberg.org/ebooks/30886"
+]
+]
+},
+{
+"n": 9,
+"t": "Graf Dracula geht ins Kino",
+"ort": "London, Berlin und Hollywood",
+"zeit": "1897 · 1922 · 1941",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#c2303a\"/><g transform=\"translate(16 16) scale(.68)\"><rect x=\"10\" y=\"22\" width=\"80\" height=\"56\" rx=\"4\" fill=\"#241b35\"/><g fill=\"#fff\"><rect x=\"15\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"15\" y=\"67\" width=\"7\" height=\"7\"/><rect x=\"27.5\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"27.5\" y=\"67\" width=\"7\" height=\"7\"/><rect x=\"40\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"40\" y=\"67\" width=\"7\" height=\"7\"/><rect x=\"52.5\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"52.5\" y=\"67\" width=\"7\" height=\"7\"/><rect x=\"65\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"65\" y=\"67\" width=\"7\" height=\"7\"/><rect x=\"77.5\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"77.5\" y=\"67\" width=\"7\" height=\"7\"/><rect x=\"15\" y=\"37\" width=\"70\" height=\"26\"/><\/g><circle cx=\"36\" cy=\"50\" r=\"9\" fill=\"#241b35\"/><path d=\"M56 42 l4 9 4 -9 4 9 4 -9\" stroke=\"#241b35\" stroke-width=\"3\" fill=\"none\"/><\/g><\/svg>",
+"quelle": "Bram Stoker, Dracula, 1897; Nosferatu, 1922; Der Wolfsmensch, 1941",
+"text": [
+"1897 erscheint in London ein Roman aus lauter Tagebüchern, Briefen und Telegrammen: „Dracula“ von Bram Stoker. Aus dem Bauern im Dorf ist ein Graf im Schloss geworden. Er hat kein Spiegelbild und fürchtet Knoblauch. Aber er kann am Tag spazieren gehen, nur zaubern kann er dann kaum. Am Ende stirbt er durch zwei Messer und nicht durch einen Pfahl.",
+"1922 dreht Friedrich Wilhelm Murnau den Stummfilm „Nosferatu“. Er braucht einen starken Schluss und lässt den Vampir im Licht der Morgensonne zu Rauch werden. Seitdem glauben fast alle, Sonne sei für Vampire tödlich.",
+"Und der Werwolf? 1941 macht der Hollywoodfilm „Der Wolfsmensch“ das Silber berühmt: Ein Stock mit silbernem Knauf besiegt das Ungeheuer. Silber gegen Zauberei kannten schon die Brüder Grimm. Im Märchen „Die zwei Brüder“ lädt ein Jäger silberne Knöpfe, weil gewöhnliche Kugeln einer Hexe nichts anhaben."
+],
+"tasks": [
+{
+"t": "sort",
+"q": "Was wurde wodurch berühmt? Sortiere.",
+"b": [
+"alter Volksglaube",
+"Roman „Dracula“",
+"Kino"
+],
+"i": [
+[
+"Vampire haben kein Spiegelbild.",
+1
+],
+[
+"Sonnenlicht vernichtet Vampire.",
+2
+],
+[
+"Ein Pfahl hält den Untoten im Grab.",
+0
+],
+[
+"Der Werwolf wird mit einem Silberknauf besiegt.",
+2
+],
+[
+"Der Vampir ist ein Graf in Transsilvanien.",
+1
+],
+[
+"Der Vampir ist ein verstorbener Bauer aus dem Dorf.",
+0
+]
+],
+"e": "Vieles, was „uralt“ wirkt, ist jünger als die Eisenbahn."
+},
+{
+"t": "find",
+"q": "Ein Klassenreferat mit vier Fehlern. Tippe sie an.",
+"s": "Den Roman „Dracula“ schrieb {Otfried Preußler|Bram Stoker}. Er besteht aus Tagebüchern, Briefen und {Kochrezepten|Telegrammen}. Im Roman kann der Graf auch {niemals|durchaus} am Tag spazieren gehen. Der Film „Nosferatu“ ist ein {Zeichentrickfilm|Stummfilm}."
+},
+{
+"t": "mc",
+"q": "Wie stirbt Dracula im Roman?",
+"o": [
+"Durch zwei Messer",
+"Durch die Sonne",
+"Durch eine Silberkugel",
+"Durch Weihwasser"
+],
+"a": 0,
+"e": "Kein Pfahl! Das überrascht fast alle. Nachlesen lohnt sich."
+}
+],
+"lock": "Ein Telegramm aus Transsilvanien im Morsealphabet. Entschlüsselt es mit der Tabelle.",
+"lh": "<div class=\"telegramm\"><b>▬ ▬ • ▬<\/b> / <b>• • ▬<\/b> / <b>•<\/b> / <b>• ▬ • •<\/b> / <b>• ▬ • •<\/b> / <b>•<\/b> / <b>▬ •<\/b><\/div><div class=\"key morse\"><span><b>A<\/b>• ▬<\/span><span><b>B<\/b>▬ • • •<\/span><span><b>C<\/b>▬ • ▬ •<\/span><span><b>D<\/b>▬ • •<\/span><span><b>E<\/b>•<\/span><span><b>F<\/b>• • ▬ •<\/span><span><b>G<\/b>▬ ▬ •<\/span><span><b>H<\/b>• • • •<\/span><span><b>I<\/b>• •<\/span><span><b>J<\/b>• ▬ ▬ ▬<\/span><span><b>K<\/b>▬ • ▬<\/span><span><b>L<\/b>• ▬ • •<\/span><span><b>M<\/b>▬ ▬<\/span><span><b>N<\/b>▬ •<\/span><span><b>O<\/b>▬ ▬ ▬<\/span><span><b>P<\/b>• ▬ ▬ •<\/span><span><b>Q<\/b>▬ ▬ • ▬<\/span><span><b>R<\/b>• ▬ •<\/span><span><b>S<\/b>• • •<\/span><span><b>T<\/b>▬<\/span><span><b>U<\/b>• • ▬<\/span><span><b>V<\/b>• • • ▬<\/span><span><b>W<\/b>• ▬ ▬<\/span><span><b>X<\/b>▬ • • ▬<\/span><span><b>Y<\/b>▬ • ▬ ▬<\/span><span><b>Z<\/b>▬ ▬ • •<\/span><\/div>",
+"word": "QUELLEN",
+"tips": [
+"Das Wort beginnt mit Q, darauf folgt immer ein U.",
+"Das Wort sagt, wonach man fragt, wenn man wissen will, woher etwas stammt."
+],
+"alt": "Knoblauch, Pfahl, Sonnenlicht, Silber: alles aus verschiedenen Zeiten zusammengewürfelt.",
+"echt": "Quellen prüfen: Woher stammt das eigentlich?",
+"seal": [
+"C",
+3
+],
+"links": [
+[
+"Vampirfilme in der Filmgeschichte (bpb)",
+"https://www.bpb.de/lernen/filmbildung/230666/vampirfilme-in-der-filmgeschichte/"
+],
+[
+"Vampirfilme (Planet Wissen)",
+"https://www.planet-wissen.de/kultur/fabelwesen/vampire/vampirfilme-100.html"
+],
+[
+"Themenheft Vampirfilme mit Arbeitsblättern (kinofenster.de, PDF, für Lehrkräfte)",
+"https://kinofenster.de/system/files/2025-03/FilmDMonats_Vampirfile_2501-2-.pdf"
+]
+]
+},
+{
+"n": 10,
+"t": "Der Glockenturm",
+"ort": "Schattenfels, eure Stadt",
+"zeit": "Heute",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><path fill=\"#fff\" d=\"M50 14 C32 16 30 34 28 52 C27 62 22 66 16 72 H84 C78 66 73 62 72 52 C70 34 68 16 50 14 Z\"/><path fill=\"#241b35\" d=\"M22 66 H78 L84 72 H16 Z\"/><circle cx=\"50\" cy=\"80\" r=\"7\" fill=\"#241b35\"/><path d=\"M44 14 a6 6 0 1 1 12 0\" stroke=\"#241b35\" stroke-width=\"4\" fill=\"none\"/><path d=\"M12 34 C8 42 8 50 10 56 M88 34 C92 42 92 50 90 56\" stroke=\"#241b35\" stroke-width=\"3.5\" fill=\"none\"/><\/g><\/svg>",
+"quelle": "Otfried Preußler, Die kleine Hexe, 1957; Angela Sommer-Bodenburg, Der kleine Vampir, 1979",
+"text": [
+"In neueren Büchern haben sich die Ungeheuer verändert. Otfried Preußlers kleine Hexe ist erst 127 Jahre alt und will eine gute Hexe werden. Ihr Freund ist der Rabe Abraxas. Bei Angela Sommer-Bodenburg sitzt eines Abends ein Vampir namens Rüdiger im Zimmer von Anton, und die beiden werden Freunde. Man muss sie nicht vertreiben. Man muss sie kennenlernen.",
+"Dafür geht in Schattenfels etwas anderes um. Im Klassenchat steht: „Mila war gestern im Wald. Danach war der Hund vom Hausmeister weg. Die ist doch unheimlich!“ Zwanzig Leute schicken es weiter. Am nächsten Morgen sitzt Mila allein.",
+"Ihr kennt das jetzt. So fing es in Leonberg auch an. Oben im Turm hängt die alte Glocke Theodora. Sie läutet nur, wenn jemand das Wort sagt, das gegen alle Schatten hilft."
+],
+"tasks": [
+{
+"t": "pairs",
+"q": "Alte und neue Wesen: Finde die Paare.",
+"p": [
+[
+"Die kleine Hexe",
+"Rabe Abraxas"
+],
+[
+"Rüdiger, der kleine Vampir",
+"Anton, ein Menschenjunge"
+],
+[
+"Bisclavret",
+"ein König, der ihm vertraut"
+],
+[
+"Katharina Kepler",
+"ein Sohn, der sie verteidigt"
+]
+]
+},
+{
+"t": "chat",
+"q": "Der Klassenchat von Schattenfels. Was schreibst du?",
+"c": [
+{
+"m": "Ben: „Mila war im Wald und danach war der Hund weg. Gruselig!!!“",
+"o": [
+"„Haha, Hexe!“",
+"„Hat das jemand gesehen oder ist das nur eine Vermutung?“"
+],
+"a": 1,
+"e": "Gut. Du fragst nach einem Beweis, wie Kepler."
+},
+{
+"m": "Lara: „Alle schreiben das, also stimmt es.“",
+"o": [
+"„Zwanzigmal weitergeleitet ist trotzdem nur eine Quelle.“",
+"„Stimmt, zwanzig Leute können sich nicht irren.“"
+],
+"a": 0,
+"e": "Genau. Weiterleiten macht nichts wahrer."
+},
+{
+"m": "Ben: „Bist du jetzt auch so eine?“",
+"o": [
+"„Okay, ich sag nichts mehr.“",
+"„Ich frage Mila selbst. Und wir helfen beim Suchen.“"
+],
+"a": 1,
+"e": "Mutig. Mila hatte den Hund übrigens gesucht. Er war im Heizungskeller eingeschlafen."
+}
+]
+},
+{
+"t": "mc",
+"q": "Was tust du, wenn das Gerede über Mila nicht aufhört?",
+"o": [
+"Abwarten, bis es allen langweilig wird",
+"Zu Mila halten und Erwachsene dazuholen",
+"Eine zweite Gruppe ohne Mila gründen",
+"Ein Gerücht über Ben erfinden"
+],
+"a": 1,
+"e": "Niemand muss das allein lösen. Vertrauenslehrkraft, Schulsozialarbeit und Eltern gehören dazu."
+}
+],
+"lock": "Der letzte Schlüssel steckt in euren alten Lösungswörtern. 2|5 heißt: Lösungswort aus Level 2, fünfter Buchstabe.",
+"lh": "<div class=\"stein\"><b>2|5<\/b><b>1|2<\/b><b>3|3<\/b><b>4|4<\/b><b>7|5<\/b><b>9|3<\/b><b>5|3<\/b><\/div>",
+"word": "NEUGIER",
+"tips": [
+"Level 2: FREUNDE, der fünfte Buchstabe ist N.",
+"Das Wort sagt, was man braucht, um Fremdes kennenzulernen, statt sich davor zu fürchten."
+],
+"alt": "In neuen Geschichten braucht man keine Gegenmittel, sondern eine Einladung zum Tee.",
+"echt": "Neugier: jemanden kennenlernen, bevor man urteilt.",
+"seal": [
+"N",
+10
+],
+"links": [
+[
+"Die kleine Hexe als Klassenlektüre (Fachhochschule Nordwestschweiz)",
+"https://www.fhnw.ch/plattformen/zl/otfried-preussler-die-kleine-hexe/"
+],
+[
+"Nachlesen: Kinderbücher über Vampire (Überblick)",
+"https://www.audible.de/blog/vampir-kinderbuecher"
+]
+]
+}
+];
+const WORT="NACHFRAGEN",GL="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><g><path fill=\"#f2e6b8\" d=\"M50 14 C32 16 30 34 28 52 C27 62 22 66 16 72 H84 C78 66 73 62 72 52 C70 34 68 16 50 14 Z\"/><path fill=\"#c2303a\" d=\"M22 66 H78 L84 72 H16 Z\"/><circle cx=\"50\" cy=\"80\" r=\"7\" fill=\"#c2303a\"/><path d=\"M44 14 a6 6 0 1 1 12 0\" stroke=\"#c2303a\" stroke-width=\"4\" fill=\"none\"/><path d=\"M12 34 C8 42 8 50 10 56 M88 34 C92 42 92 50 90 56\" stroke=\"#c2303a\" stroke-width=\"3.5\" fill=\"none\"/><\/g><\/svg>",BAT="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><g fill=\"#c2303a\"><path d=\"M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z\"/><\/g><\/svg>",
+MIT=document.getElementById('tM').innerHTML,
+LIT=document.getElementById('tL').innerHTML,
+AUTOR="Ulrich Schmalz, StD";
+
+const $=(s,e=document)=>e.querySelector(s),el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e},
+esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let S={team:'',angst:3,kerzen:3,st:{},frei:false,ende:false};
+const KEY='mitternachtswache1';
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const sav=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}kopf()};
+const v=$('#v');let uhr=0;
+function kopf(){const a=$('#angst');a.innerHTML='<span style="margin-right:6px">Angst</span>'+Array.from({length:10},(_,i)=>`<i class="${i<S.angst?'an':''}"></i>`).join('');a.setAttribute('aria-label',`Angst ${S.angst} von 10`);
+ const k=$('#kerzen');k.title=S.kerzen+' von 3 Kerzen brennen';k.innerHTML=[1,2,3].map(i=>`<svg width="14" height="28" viewBox="0 0 14 28" aria-hidden="true"><rect x="3" y="11" width="8" height="17" fill="#fffdf4"/>${i<=S.kerzen?'<path d="M7 0 C11 5 11 9 7 10 C3 9 3 5 7 0Z" fill="#f0a33c"/>':''}</svg>`).join('')}
+function angst(d){S.angst=Math.max(0,S.angst+d);if(S.angst>=10){S.angst=5;S.kerzen=Math.max(0,S.kerzen-1);hinweis(S.kerzen?'Die Angst wird zu groß, eine Kerze erlischt. Atmet tief durch, dann geht es weiter.':'Alle Kerzen sind aus. Ihr dürft trotzdem weiterspielen, denn im Dunkeln hilft Weiterdenken erst recht.')}sav()}
+function hinweis(t){let h=$('#hin');if(!h){h=el('div');h.id='hin';h.setAttribute('role','status');h.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#c2303a;color:#fff;padding:14px 20px;border-radius:10px;z-index:9;width:min(92vw,520px)';document.body.append(h)}h.textContent=t;h.hidden=false;clearTimeout(h._t);h._t=setTimeout(()=>h.hidden=true,6000)}
+const zeig=()=>{$('#start').hidden=true;$('#app').hidden=false;clearInterval(uhr);try{speechSynthesis.cancel()}catch(e){}v.innerHTML='';scrollTo(0,0);kopf()};
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+function route(){const h=location.hash.slice(1),m=h.match(/^level-(\d+)$/);
+ if(m&&D[m[1]-1])return level(D[m[1]-1]);if(h==='karte')return karte();if(h==='mittel')return seite('Das Mittel-Lexikon','<p>24 Mittel aus dem Brettspiel. Rot: aus einer Geschichte. Blau: alter Volksglaube. Grün: hilft wirklich.</p><ul class="lex">'+MIT+'</ul>');
+ if(h==='quellen')return seite('Quellen und Bücher','<div class="blatt">'+LIT+'</div>');if(h==='turm')return turm();
+ $('#start').hidden=false;$('#app').hidden=true}
+function seite(t,h){zeig();v.append(el('h2','',t),el('div','',h))}
+const fertig=()=>D.filter(x=>S.st[x.n]!=null).length;
+function siegel(){const b=[];for(let p=1;p<=10;p++){const x=D.find(d=>d.seal[1]===p),a=S.st[x.n]!=null;b.push(`<span><b class="${a?'an':''}">${a?x.seal[0]:''}</b><small>${p}</small></span>`)}return `<div class="siegel" aria-label="Gesammelte Siegel">${b.join('')}</div>`}
+function karte(){zeig();const n=fertig();
+ v.append(el('h2','',S.team?esc(S.team)+' auf Wache':'Der Stadtplan von Schattenfels'),el('p','',n<10?`${n} von 10 Fällen gelöst. Jeder Fall bringt ein Siegel mit einem Buchstaben und seinem Platz im Lösungswort.`:'Alle Fälle sind gelöst. Der Glockenturm ist offen!'),el('div','',siegel()));
+ if(n===10){const b=el('button','b','Hinauf zum Glockenturm');b.onclick=()=>go('turm');v.append(b)}
+ const u=el('ul');u.id='orte';D.forEach(x=>{const li=el('li'),d=S.st[x.n]!=null,b=el('button',d?'fertig':'',`${x.em}<b>${x.n}. ${x.t}</b><small>${x.zeit}</small>${d?`<small>${S.st[x.n]} von 3 Sternen</small>`:''}`);
+  if(!S.frei&&!d&&x.n>1&&S.st[x.n-1]==null)b.disabled=true;b.onclick=()=>go('level-'+x.n);li.append(b);u.append(li)});v.append(u);
+ const z=el('div','zeile',`<label style="min-height:44px;display:flex;gap:9px;align-items:center"><input type="checkbox" id="frei" style="width:22px;height:22px" ${S.frei?'checked':''}> Alle Level öffnen (für Brettspiel und Klasse)</label>`);
+ const r=el('button','b z','Neu beginnen');let ok=0;r.onclick=()=>{if(!ok){ok=1;r.textContent='Wirklich alles löschen?';return}S={team:S.team,angst:3,kerzen:3,st:{},frei:S.frei,ende:false};sav();karte()};z.append(r);v.append(z);$('#frei').onchange=e=>{S.frei=e.target.checked;sav();karte()}}
+function level(x){zeig();let i=-1,fehler=0;const B=el('div','blatt');v.append(B);
+ const f=()=>{fehler++;angst(1)},kopfz=s=>{B.innerHTML='';B.append(el('div','kopfz',`${x.em}<div><p>Level ${x.n} · ${x.zeit}</p><h2 style="margin:.1em 0">${x.t}</h2><p>${s}</p></div>`));v.focus({preventScroll:true});scrollTo(0,0)};
+ const weiter=t=>{const z=el('div','zeile'),b=el('button','b',t);b.onclick=next;z.append(b);B.append(z);b.focus({preventScroll:true});return z};
+ function next(){clearInterval(uhr);try{speechSynthesis.cancel()}catch(e){}i++;
+  if(i===0){kopfz(x.ort);B.append(el('div','txt',x.text.map(p=>`<p>${p}</p>`).join('')+`<p class="qu">Nacherzählt nach: ${x.quelle}</p>`));const z=weiter('Zu den Aufgaben');if('speechSynthesis' in window){const l=el('button','b z','Vorlesen');l.style.color='#fff';l.onclick=()=>{try{if(speechSynthesis.speaking){speechSynthesis.cancel();l.textContent='Vorlesen';return}const u=new SpeechSynthesisUtterance(x.text.join(' '));u.lang='de-DE';u.rate=.95;u.onend=()=>l.textContent='Vorlesen';speechSynthesis.speak(u);l.textContent='Stopp'}catch(e){}};z.append(l)}return}
+  const T=x.tasks[i-1];
+  if(T){kopfz(`Aufgabe ${i} von ${x.tasks.length}`);B.append(el('p','',`<b>${T.q}</b>`));const d=el('div');B.append(d);let vor=fehler;A[T.t](T,d,f,e=>{if(fehler===vor)angst(-1);if(e)B.append(el('div','erk',e));weiter(i<x.tasks.length?'Nächste Aufgabe':'Zum Schloss')});return}
+  if(i===x.tasks.length+1)return schloss();siegelbild()}
+ function schloss(){kopfz('Das Schloss');B.append(el('p','',`<b>${x.lock}</b>`),el('div','',x.lh));let t=0;
+  const z=el('form','zeile','<label for="wort">Lösungswort</label><input id="wort" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="14"><button class="b">Aufschließen</button>'),m=el('div'),tb=el('button','b z','Tipp (Angst +1)');tb.type='button';z.append(tb);B.append(z,m);
+  tb.onclick=()=>{if(t<2){m.append(el('div','erk','Tipp: '+x.tips[t]));t++;f();if(t===2)tb.remove()}};
+  z.onsubmit=e=>{e.preventDefault();const w=$('#wort').value.toUpperCase().replace(/[^A-ZÄÖÜ]/g,'');if(!w)return;if(w===x.word)next();else{f();m.append(el('div','erk r',`„${esc(w)}“ passt nicht. Schaut noch einmal genau hin.`))}}}
+ function siegelbild(){const st=Math.max(1,3-Math.floor(fehler/2));S.st[x.n]=Math.max(st,S.st[x.n]||0);sav();kopfz('Fall gelöst!');
+  B.append(el('div','',`<div class="gsiegel" aria-label="Siegel ${x.seal[0]}">${x.seal[0]}</div><p style="text-align:center"><b>Siegel ${x.seal[0]}, Platz ${x.seal[1]}</b> · ${st} von 3 Sternen<br>Spielt ihr mit dem Brett? Dann nehmt jetzt dieses Siegel.</p><div class="erk"><b>Was in der Geschichte hilft:</b> ${x.alt}<br><b>Was wirklich hilft:</b> ${x.echt}</div><p><b>Weiterforschen</b></p><ul>${x.links.map(l=>`<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`).join('')}</ul>`));
+  const z=el('div','zeile'),a=el('button','b',fertig()===10?'Zum Glockenturm':x.n<10?'Nächster Fall':'Zum Stadtplan');a.onclick=()=>go(fertig()===10?'turm':x.n<10?'level-'+(x.n+1):'karte');z.append(a);if(x.n<10||fertig()===10){const k=el('button','b z','Stadtplan');k.onclick=()=>go('karte');z.append(k)}B.append(z)}
+ next()}
+const A={
+mc(T,d,f,ok){mix(T.o.map((o,i)=>[o,i])).forEach(([o,i])=>{const b=el('button','opt',o);b.onclick=()=>{if(i===T.a){b.classList.add('gut');d.querySelectorAll('button').forEach(x=>x.disabled=true);ok(T.e)}else{b.classList.add('nein');b.disabled=true;f()}};d.append(b)})},
+order(T,d,f,ok){let n=0;d.append(el('p','','Tippe die Sätze nacheinander an, vom ersten bis zum letzten.'));let m;do m=mix(T.i.map((t,i)=>[t,i]));while(m.every((x,i)=>x[1]===i));m.forEach(([t,i])=>{const b=el('button','opt',t);b.onclick=()=>{if(i===n){n++;b.classList.remove('nein');b.classList.add('gut');b.innerHTML=`<b>${n}.</b> ${t}`;b.disabled=true;if(n===T.i.length)ok('Die Reihenfolge stimmt.')}else{b.classList.add('nein');setTimeout(()=>b.classList.remove('nein'),700);f()}};d.append(b)})},
+sort(T,d,f,ok){const q=mix(T.i);let n=0;const l=el('div'),z=el('div','topf'),li=el('div');d.append(l,z,li);
+ const s=()=>{if(n===q.length){l.remove();z.remove();ok(T.e);return}l.innerHTML=`<p style="font-size:21px;background:#f0ecf7;padding:16px;border-radius:10px">${q[n][0]}</p>`};
+ T.b.forEach((b,i)=>{const k=el('button','opt',b);k.onclick=()=>{if(q[n][1]===i){li.append(el('p','qu',`✓ ${q[n][0]} → <b>${b}</b>`));n++;s()}else{k.classList.add('nein');setTimeout(()=>k.classList.remove('nein'),700);f()}};z.append(k)});s()},
+pairs(T,d,f,ok){const g=el('div','zwei'),a=el('div'),b=el('div');let s=null,n=0;d.append(el('p','','Tippe links und dann rechts.'),g);g.append(a,b);
+ T.p.forEach((p,i)=>{const k=el('button','opt',p[0]);k.onclick=()=>{a.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));k.classList.add('sel');s=[k,i]};a.append(k)});
+ let m;do m=mix(T.p.map((p,i)=>[p[1],i]));while(m.every((x,i)=>x[1]===i));
+ m.forEach(([t,i])=>{const k=el('button','opt',t);k.onclick=()=>{if(!s)return hinweis('Wähle zuerst links etwas aus.');if(s[1]===i){n++;s[0].className=k.className='opt gut';s[0].innerHTML=`${n}. ${s[0].innerHTML}`;k.innerHTML=`${n}. ${t}`;s[0].disabled=k.disabled=true;s=null;if(n===T.p.length)ok('Alle Paare gefunden.')}else{k.classList.add('nein');setTimeout(()=>k.classList.remove('nein'),700);f()}};b.append(k)})},
+find(T,d,f,ok){const p=el('p');p.style.fontSize='20px';let n=0,g=0;T.s.split(/(\{[^}]+\})/).forEach(t=>{const m=t.match(/^\{(.+)\|(.+)\}$/);(m?[m]:t.split(/\s+/).filter(Boolean)).forEach(w=>{const x=Array.isArray(w);if(!x&&/^[.,]+$/.test(w)){p.append(w);return}const b=el('button','stelle',x?m[1]:w);if(x)g++;b.onclick=()=>{if(x){n++;b.classList.add('gut');b.innerHTML=`<s>${m[1]}</s> ${m[2]}`;b.disabled=true;if(n===g)ok('Alle Fehler gefunden und verbessert.')}else{b.disabled=true;f();hinweis(`„${w.replace(/[.,„“]/g,'')}“ ist kein Fehler.`)}};p.append(' ',b)})});d.append(p)},
+chat(T,d,f,ok){let n=0;const s=()=>{const c=T.c[n];if(!c){ok('Gut nachgefragt!');return}d.append(el('div','chat',c.m));const z=el('div');d.append(z);mix(c.o.map((o,i)=>[o,i])).forEach(([o,i])=>{const b=el('button','opt',o);b.onclick=()=>{if(i===c.a){z.remove();d.append(el('div','chat ich',o),el('p','qu',c.e));n++;s()}else{b.classList.add('nein');b.disabled=true;f()}};z.append(b)})};s()},
+seeds(T,d,f,ok){const F=el('div','feld',`<div class="fe"></div><div class="fl">${BAT}</div>`),z=el('div','zeile'),a=el('button','b','Los!'),o=el('button','b z','Ohne Zeitdruck'),c=el('span');z.append(a,o,c);d.append(F,z);let dauer=22;
+ const spiel=zeit=>{clearInterval(uhr);z.hidden=true;F.querySelectorAll('button').forEach(x=>x.remove());let n=0;const t0=performance.now();
+  for(let i=0;i<15;i++){const b=el('button');b.setAttribute('aria-label','Mohnkorn');b.style.left=`${3+(i%5)*19+Math.random()*9}%`;b.style.top=`${95+Math.floor(i/5)*75+Math.random()*30}px`;b.onclick=()=>{b.remove();n++;if(n===15){clearInterval(uhr);F.remove();z.remove();ok('Geschafft! Der Vampir zählt noch, da kräht schon der Hahn. Dass Untote zählen müssen, ist ein alter Volksglaube.')}};F.append(b)}
+  const fl=$('.fl',F);fl.style.left='0';if(!zeit)return;uhr=setInterval(()=>{const p=(performance.now()-t0)/1000/zeit;fl.style.left=`calc(${Math.min(p,1)*100}% - ${Math.min(p,1)*90}px)`;if(p>=1){clearInterval(uhr);F.querySelectorAll('button').forEach(x=>x.remove());dauer+=8;z.hidden=false;a.textContent='Noch einmal';c.textContent='Zu langsam. Beim nächsten Mal habt ihr mehr Zeit.'}},60)};
+ a.onclick=()=>spiel(dauer);o.onclick=()=>spiel(0)}};
+function klang(){try{const c=new (window.AudioContext||window.webkitAudioContext)();for(let k=0;k<4;k++)[1,2,2.4,3,4.2].forEach((m,j)=>{const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+k*1.7;o.frequency.value=196*m;g.gain.setValueAtTime(.16/(j+1),t);g.gain.exponentialRampToValueAtTime(.0004,t+3);o.connect(g).connect(c.destination);o.start(t);o.stop(t+3)})}catch(e){}}
+function turm(){zeig();const g=el('div','',GL);g.firstChild.id='glocke';const n=fertig();v.append(g,el('h2','','Der Glockenturm'));v.lastChild.style.textAlign='center';
+ if(S.ende)return urkunde();
+ const t=el('div','blatt',`<p>Theodora schweigt seit zehn Nächten. Sie läutet nur, wenn jemand das Wort sagt, das gegen alle Schatten hilft. Ordnet eure zehn Siegel nach ihren Plätzen.</p>${n<10?`<p>Euch fehlen hier noch ${10-n} Siegel. Spielt ihr mit dem Brett, nehmt die Siegel vom Tisch.</p>`:''}<form class="zeile"><label for="wort">Das Wort</label><input id="wort" autocomplete="off" maxlength="14"><button class="b">Läuten</button></form><div role="status"></div>`);v.append(t);
+ $('form',t).onsubmit=e=>{e.preventDefault();if($('#wort').value.toUpperCase().trim()===WORT){S.ende=true;sav();klang();$('#glocke').classList.add('laut');t.remove();urkunde()}else $('[role=status]',t).innerHTML='<p class="erk r">Ein dumpfes Klack. Das war nicht das richtige Wort.</p>'}}
+function urkunde(){const s=Object.values(S.st).reduce((a,b)=>a+b,0),r=s>=27?'Meister der Mitternachtswache':s>=20?'Wächter mit Laterne':'Lehrling mit Mut',h=new Date(),B=el('div','blatt',`<div style="text-align:center"><p style="font:54px/1 Titel,serif;margin:0 0 12px">Nachfragen</p><p>Die Glocke läutet! Kein Knoblauch, kein Silber und kein Kraut hilft gegen alle Schatten. Aber eine Frage hilft immer: <b>Woher weißt du das?</b></p><p class="t" style="font-size:34px;margin-bottom:0">Urkunde</p><p><b>${esc(S.team||'Dieses Team')}</b> hat alle zehn Nächte überstanden.<br>${s?`Sterne: ${s} von 30<br>Rang: <b>${r}</b><br>`:''}Kerzen: ${S.kerzen} von 3 · ${h.toLocaleDateString('de-DE')}<br>${AUTOR}</p></div>`);
+ v.append(B);const z=el('div','zeile'),a=el('button','b','Noch einmal läuten'),k=el('button','b z','Stadtplan');a.onclick=()=>{klang();const g=$('#glocke');g.classList.remove('laut');void g.getBoundingClientRect();g.classList.add('laut')};k.onclick=()=>go('karte');z.append(a,k);z.style.justifyContent='center';B.append(z)}
+const start=d=>{if(d&&d.S)S=Object.assign(S,d.S);$('#team').value=S.team;
+ $('#team').oninput=e=>{S.team=e.target.value;sav()};$('#los').onclick=()=>go('karte');
+ document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));addEventListener('hashchange',route);route()};
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({S}));
+if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data||{});
+}
+</script></body></html>
